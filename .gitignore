@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Test and coverage
+.pytest_cache/
+.coverage
+
+# IDE
+.vscode/
+.idea/
+
+# Generated output
+output/
+
+# Logs
+*.log
